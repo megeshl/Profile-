@@ -33,7 +33,7 @@
 <div align="center">
 
 ```yaml
-name: Your Name
+name: Megesh L 
 role: Software Engineer · AI/ML Engineer · Full Stack Developer
 focus: Building performant, scalable, production-grade systems
 mindset: Product-driven engineering with deep technical craftsmanship
